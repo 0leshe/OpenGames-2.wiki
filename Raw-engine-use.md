@@ -45,12 +45,14 @@ Components is things wich we add to object to make then look cool.
 |TEXT|3|
 |MATERIAL|4|
 |BOXCOLIDER|5|
+
 Component types, duh.
 ## Component.createComponent(Object,componentType)
 |Name|Name|Desc|
 |-|-|-|
 |_table_|Object|Object for adding component.|
 |_int_|componentType|What type of component do we need to add.|
+
 Create component of _n_ type for _Object_.
 ## Component.componentTypes.SCRIPT
 
