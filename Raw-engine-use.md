@@ -18,8 +18,8 @@ Object is uniqe object thats have several options.
 |_function_|**:getComponentID(_table_ component)**|Gets ID of component.|
 |_function_|**:remove()**|Delete object from render and scene.|
 
-### OE.createObject() extends OE.createEmpty
-Creating and adding object to current active scene.
+### OE.createObject() extends OE.createEmpty _int_ ID
+Creating and adding object to current active scene. Return ID of create object. Check out scene managment for more info.
 ## Object.Transform
 |Type|Name|Desc|
 |-|-|-|
