@@ -25,12 +25,12 @@ Creating and adding object to current active scene. Return ID of create object. 
 |-|-|-|
 |_table_|**.Position**|position.|
 |_table_|**.Scale**|scale.|
-## Object.Position
+## Transform.Position
 |Type|Name|Desc|
 |-|-|-|
 |_int_|**.x**|X of object in scene.|
 |_int_|**.y**|Y of object in scene.|
-## Object.Scale
+## Transform.Scale
 |Type|Name|Desc|
 |-|-|-|
 |_int_|**.Width**|Width of object in scene.|
