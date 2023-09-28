@@ -47,13 +47,15 @@ Components is things wich we add to object to make then look cool.
 |BOXCOLIDER|5|
 
 Component types, duh.
-## Component.createComponent(Object,componentType)
+## Component.createComponent(Object,componentType) _int_ ID
 |Name|Name|Desc|
 |-|-|-|
 |_table_|Object|Object for adding component.|
 |_int_|componentType|What type of component do we need to add.|
 
-Create component of _n_ type for _Object_.
+Create component of _n_ type for _Object_. Return ID of Component. 
+
+To call that component use Object.Components[ID]
 ## Component.componentTypes.SCRIPT
 
 ***
