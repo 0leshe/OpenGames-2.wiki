@@ -109,7 +109,7 @@ To call that component use Object.Components[ID]
 |_int_|**.Width**|Scale offset for width.|
 |_int_|**.Height**|Scale offset for height.|
 # Render
-Adding object to render. Useful thig youknow?
+Adding object to render. Useful thing youknow?
 
 ## Render.renderTypes
 |Name|Value|
@@ -225,11 +225,17 @@ Contains tables of localizations. Fox exemple:
 |_string_|Title|Titile(Name) of widnow|
 # Scene
 ["SceneName"] = {
+
 Storage = {["Storage file name"] = "local test = require('gui')"},
+
 Localization = {"SameAsLocalizationsForProject"},
+
 Name = "Scene Name",
+
 Objects = {123123412 = {ID = 123123412, renderMode = 2}},
+
 RenderObjects = {123123412 = {x=1,y=2,localX=2,localY=1,colors={pressed={background=0x233333}}, "GUI object"}}
+
 }
 ## OE.deepcopy(OriginalTable) _table_ Copied table
 Copy table without linking to others table.
@@ -237,7 +243,7 @@ Copy table without linking to others table.
 Creating\using workspace as window. Reloads all render and scripts.
 ## OE.exit()
 Closes all scripts and just kills he self lol.
-## OE.getProjectName() _string_ Porject Nmae
+## OE.getProjectName() _string_ Project Nmae
 .....
 ## OE.reloadScene()
 Loading scene again
@@ -246,4 +252,4 @@ Loading scene render and scripts.
 ## OE.tick()
 Executes all scripts update things.
 # After all
-Hey< you made it to the end! Good luck!
+Hey! you made it to the end! Good luck!
