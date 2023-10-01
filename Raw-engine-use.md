@@ -71,8 +71,8 @@ To call that component use Object.Components[ID]
 ## Component.componentTypes.MATERIAL
 |Type|Name|Desc|
 |-|-|-|
-|_table_|**.Colors**|Colors for this material.|
-### Component.componentTypes.MATERIAL.Colors
+|_table_|**.Color**|Colors for this material.|
+### Component.componentTypes.MATERIAL.Color
 |Type|Name|Desc|
 |-|-|-|
 |_int_|**.First**|First color for GUI._object_. Like bg for buttons, input, color for text etc.|
