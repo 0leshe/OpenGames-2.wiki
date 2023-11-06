@@ -130,33 +130,33 @@ Some types adds uniq vars, like onTouch .Roll() etc.
 |-|-|-|
 |_function_|**.onTouch**|Calls when button clicked|
 |_string_|**.ButtonType**|Chooses type of button, more info below|
-# renderTypes.INPUT aditional vars
+### renderTypes.INPUT aditional vars
 |Type|Name|Desc|
 |-|-|-|
 |_function_|**.onInputFinished**|Calls when user ended inputing|
-# renderTypes.SWITCH aditional vars
+### renderTypes.SWITCH aditional vars
 |Type|Name|Desc|
 |-|-|-|
 |_function_|**.onStateChanged**|Calls when switch change state|
 |_bool_|**.State**|State of switch|
-# renderTypes.SLIDER aditional vars
+### renderTypes.SLIDER aditional vars
 |Type|Name|Desc|
 |-|-|-|
 |_function_|**.onValueChanged**|Calls when user drags slider|
 |_int_|**.maxValue**|Maximum slider value|
 |_int_|**.minValue**|Minimum slider value|
 |_int_|**.Value**|Current slider value|
-# renderTypes.PROGRESSBAR aditional vars
+### renderTypes.PROGRESSBAR aditional vars
 |Type|Name|Desc|
 |-|-|-|
 |_int_|**.Value**|How full is progressbar|
-# renderTypes.COMBOBOX aditional vars
+### renderTypes.COMBOBOX aditional vars
 |Type|Name|Desc|
 |-|-|-|
 |_table_|**.Items**|All items in that comboBox|
-|_function_|**.addItem(name,onTouch,disabled)**|Adding item to comboBox|
+|_function_|**.addItem(name, onTouch, disabled)**|Adding item to comboBox|
 |_function_|**.removeItem(name)**|Removes item from comboBox|
-# renderTypes.PROGRESSINDICATOR aditional vars
+### renderTypes.PROGRESSINDICATOR aditional vars
 |Type|Name|Desc|
 |-|-|-|
 |_bool_|**.Active**|Changes is indicator active|
