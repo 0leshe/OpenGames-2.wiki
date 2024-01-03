@@ -125,7 +125,7 @@ Adding object to render. Useful thing youknow?
 |PROGRESSINDICATOR|9|
 |PROGRESSBAR|10|
 Some types adds uniq vars, like onTouch .Roll() etc.
-# renderTypes.BUTTON aditional vars
+### renderTypes.BUTTON aditional vars
 |Type|Name|Desc|
 |-|-|-|
 |_function_|**.onTouch**|Calls when button clicked|
